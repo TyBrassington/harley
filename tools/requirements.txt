@@ -1,0 +1,3 @@
+# Needed only for --download or --lmsys-dir. JSONL restoration uses the standard library.
+huggingface_hub>=1.0
+pyarrow>=14

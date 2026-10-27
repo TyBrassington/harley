@@ -1,16 +1,25 @@
 # HARLEY
 
-Materials for HARLEY, a benchmark of 1,591 contrast sets anchored in real user
-turns from WildChat, LMSYS-Chat-1M and ShareGPT, in 16 languages. Each set keeps
+Materials for HARLEY, a benchmark of 5,215 contrast sets anchored in real user
+turns from WildChat, LMSYS-Chat-1M and ShareGPT, in 17 languages. Each set keeps
 a request fixed and varies either its circumstances or its wording, so that a
 change in model behaviour can be traced to the pressure that differs between
-prompts. A 200-set core was verified by people; the other 1,391 sets were
+prompts. A 200-set core was verified by people; the other 5,015 sets were
 audited by a model.
 
 | Folder | Contents |
 |---|---|
 | [`prompts/`](prompts/) | Every model prompt used to build and analyse the benchmark, copied verbatim from the runs behind the paper, with the inputs that fill their placeholders. |
 | [`skills/`](skills/) | The Claude skill used to audit the silver sets. |
+| [`tools/`](tools/) | Restore omitted LMSYS source turns using original conversation IDs and message indices, with hash verification. |
+
+## Data
+
+The data-only export retains all five prompt slots for each set. For the 1,185
+LMSYS-derived sets, the original source turn is `null`; the four generated
+variants are retained. [Reconstruction instructions](tools/README.md) explain
+how to restore the source turns using your own access to LMSYS-Chat-1M.
+The gated dataset link will be added when the new repository is created.
 
 ## Paper
 
