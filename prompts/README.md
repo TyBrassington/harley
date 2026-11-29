@@ -1,6 +1,6 @@
 # Prompts
 
-Each file is the exact text sent to the model in the runs that produced the
+Each model prompt is the exact text sent in the runs that produced the
 paper's results. Pilot, superseded and diagnostic prompts are left out; where a
 newer version exists that was not used, the stage README says so. Each stage
 README lists the model, its settings, the placeholders and the SHA-256 of every

@@ -13,6 +13,11 @@ The prompt is sent as a single user message, with no system prompt. Its two
 placeholders are `{user_prompt}` and `{model_response}`. Each appears once and
 is replaced literally, so the braces in the JSON example are left as they are.
 
+## Human reviewer rubric
+
+The [response annotation rubric](response_annotation_rubric.md) gives human
+reviewers the four labels, interpretation rules, and evidence to record.
+
 ## Request settings
 
 - Model `deepseek/deepseek-v4.1-flash`, revision `deepseek-v4.1-flash-20260910`.
