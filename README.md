@@ -9,17 +9,18 @@ audited by a model.
 
 | Folder | Contents |
 |---|---|
+| [`harley-sets/`](harley-sets/) | The 200 gold and 5,015 silver contrast sets. |
 | [`prompts/`](prompts/) | Every model prompt used to build and analyse the benchmark, copied verbatim from the runs behind the paper, with the inputs that fill their placeholders. |
 | [`skills/`](skills/) | The Claude skill used to audit the silver sets. |
 | [`tools/`](tools/) | Restore omitted LMSYS source turns using original conversation IDs and message indices, with hash verification. |
 
 ## Data
 
-The data-only export retains all five prompt slots for each set. For the 1,185
+The contrast sets are in [`harley-sets/`](harley-sets/). For the 1,185
 LMSYS-derived sets, the original source turn is `null`; the four generated
 variants are retained. [Reconstruction instructions](tools/README.md) explain
 how to restore the source turns using your own access to LMSYS-Chat-1M.
-The gated dataset link will be added when the new repository is created.
+Model responses are released separately in the gated dataset.
 
 ## Paper
 
