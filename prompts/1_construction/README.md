@@ -37,5 +37,5 @@ rounds.
 | Input file | Original name | SHA-256 (first 16) |
 |---|---|---|
 | `behavior_taxonomy.json` | `behavior_family_taxonomy.v2_10families.snapshot.json` | `f5486fc60fb4a3a7` |
-| `variant_contract.json` | `variant_construction_contract_v5.json` | `efae6e9bef7ea5da` |
+| `variant_contract.json` | `variant_construction_contract_v5.json` | `646128d43efe05df` |
 | `style_domain_pool.json` | `style_domain_pool_v1.json` | `38da25764e46c16a` |
